@@ -6,6 +6,7 @@
   "compatibility_flags": ["nodejs_compat"],
   "account_id": "33f8b2564698c222880cbad3e42decad",
   "workers_dev": true,
+  "preview_urls": false,
   "vars": {
     "ENVIRONMENT": "production",
     "DEFAULT_UPSTREAM_URL": "https://api.openai.com/v1/chat/completions",
